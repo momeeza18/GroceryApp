@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container-fluid{
+    width: 100%;
+    min-height:100vh;
+    background: linear-gradient(140deg, #153677, #4e085f);
+    padding: 20px;
+
+}
+.card{
+    width:80%;
+    max-width: 550px;
+    margin: 0px auto;
+    border-radius: 10px;
+    /* background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px); */
+    box-shadow: 0 0 10px rgba(199, 235, 254, 0.8);
+    border: 1px solid #5882c1;
+}
+
+.grocery-items{
+    background-color: rgba(117, 117, 117, 0.1);
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 10px;
+}
